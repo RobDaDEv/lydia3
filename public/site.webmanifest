@@ -1,0 +1,21 @@
+{
+  "name": "Lydia AI",
+  "short_name": "LydiaAI",
+  "description": "Matrix-born meme coin concierge on Solana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#010409",
+  "theme_color": "#00ff9c",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png", 
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
